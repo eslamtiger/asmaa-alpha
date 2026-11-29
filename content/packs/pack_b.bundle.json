@@ -1,0 +1,13 @@
+{
+  "bundleVersion": "1.0",
+  "packId": "neutral_pack_b",
+  "title": "Neutral pack B",
+  "ui": { "direction": "rtl", "mathDirection": "ltr", "language": "ar" },
+  "files": {
+    "world": "./content/world_pack_b.json",
+    "manifest": "./content/manifest_b.json",
+    "missions": ["./content/mission_pack_b.json"],
+    "guidance": "./content/guidance_pack_b.json",
+    "economy": "./content/economy_pack_b.json"
+  }
+}

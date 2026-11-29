@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "0.1",
+  "placeholder": "اكتب جملة بالحروف والناتج",
+  "correctFormulaId": "combine",
+  "formulas": [
+    {
+      "id": "combine",
+      "label": "ضم قطعتين",
+      "template": "a + b = c",
+      "partial": "a + _ = c"
+    },
+    {
+      "id": "take_away",
+      "label": "شيل قطعة من قطعة",
+      "template": "a - b = c",
+      "partial": "a - _ = c"
+    },
+    {
+      "id": "share",
+      "label": "قسّم على أجزاء",
+      "template": "a / b = c",
+      "partial": "a / _ = c"
+    }
+  ],
+  "hints": {
+    "unreadable": [
+      "الجملة مش مفهومة. استخدم حروف وعلامات + - * / وعلامة = واحدة بس."
+    ],
+    "unmapped_symbol": [
+      "في حرف مش مربوط بقطعة. اربطه الأول.",
+      "راجع الحروف اللي ربطتها فوق."
+    ],
+    "wrong_number": [
+      "العملية مظبوطة الشكل بس الناتج مش بيطابق القطع. عدّ القطع تاني.",
+      "حط القطعتين جنب بعض وعدّهم واحدة واحدة."
+    ],
+    "wrong_relationship": [
+      "الأرقام بتطلع صح بس العملية مش اللي حصلت للقطع. فكر إيه اللي عملته بإيدك."
+    ],
+    "division_by_zero": [
+      "مينفعش القسمة على صفر."
+    ],
+    "no_action": [
+      "اعمل حاجة بالقطع الأول، وبعدين اكتب."
+    ],
+    "illegal_action": [
+      "الحركة دي مش مسموحة. جرب حركة تانية."
+    ],
+    "wrong_operation": [
+      "اللي كتبته مش بيطابق اللي عملته بالقطع."
+    ],
+    "wrong_formula": [
+      "فكر: إيه اللي عملته في القطعتين؟"
+    ]
+  },
+  "npc": {
+    "intro": "اختار الورقة اللي تناسب اللي عملته.",
+    "onWrongFormula": "الورقة دي مش مناسبة. جرب تانية.",
+    "onSuccess": "اختيار مظبوط."
+  },
+  "policy": {
+    "guided_demo": {
+      "hints": true,
+      "reference": true,
+      "scrolls": [
+        "full",
+        "partial",
+        "blank"
+      ],
+      "countsAsIndependent": false
+    },
+    "independent": {
+      "hints": true,
+      "reference": true,
+      "scrolls": [
+        "partial",
+        "blank"
+      ],
+      "countsAsIndependent": true
+    },
+    "transfer": {
+      "hints": true,
+      "reference": false,
+      "scrolls": [
+        "blank"
+      ],
+      "countsAsIndependent": true
+    }
+  },
+  "secrets": [
+    "3/4"
+  ]
+}

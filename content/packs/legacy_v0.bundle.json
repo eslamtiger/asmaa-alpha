@@ -1,0 +1,8 @@
+{
+  "packId": "legacy_pack",
+  "worldFile": "./content/world_neutral.json",
+  "manifestFile": "./content/manifest_a.json",
+  "missionFiles": ["./content/mission.json"],
+  "guidanceFile": "./content/guidance_neutral.json",
+  "economyFile": "./content/economy_pack_a.json"
+}

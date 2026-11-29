@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "0.1",
+  "packId": "x",
+  "assets": [
+    {
+      "id": "Bad Id",
+      "type": "sprite",
+      "path": "/etc/passwd"
+    }
+  ]
+}

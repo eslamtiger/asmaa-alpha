@@ -1,0 +1,67 @@
+{
+  "type": "mapping_practical",
+  "schemaVersion": "1.0",
+  "missionId": "live_combine_a",
+  "skillId": "skill_combine",
+  "mode": "learning",
+  "title": "توزيع بالتساوي (تجريبي)",
+  "unit": "count",
+  "scale": 1,
+  "objects": [
+    {
+      "id": "piece_one",
+      "label": "القطعة الأولى",
+      "quantity": "6"
+    },
+    {
+      "id": "piece_two",
+      "label": "القطعة الثانية",
+      "quantity": "1"
+    }
+  ],
+  "requiredActions": [
+    {
+      "action": "distribute"
+    }
+  ],
+  "actionMap": {
+    "schemaVersion": "0.1",
+    "rules": [
+      {
+        "action": "distribute",
+        "operation": "/"
+      }
+    ]
+  },
+  "expectedTemplate": "{piece_one} / 3",
+  "expectedResult": "2",
+  "scrolls": {
+    "full": [
+      "وزّع بالتساوي بعلامة / ثم = والناتج"
+    ],
+    "one_missing": [
+      "القطعة الأولى / ____ = الناتج"
+    ],
+    "half_hidden": [
+      "القطعة الأولى / ____ = ____"
+    ],
+    "minimal_clues": [
+      "قسمة ثم ناتج"
+    ]
+  },
+  "workedSolution": [
+    "اربط حرف بكل قطعة",
+    "وزّع القطعة الأولى بالأزرار",
+    "اكتب الحرف / عدد الأجزاء = الناتج"
+  ],
+  "encouragement": [
+    "كمّل، إنت قريب",
+    "خد وقتك وجرّب تاني"
+  ],
+  "guidance": {
+    "correctFormulaId": "combine"
+  },
+  "actionParams": {
+    "parts": 3
+  }
+}

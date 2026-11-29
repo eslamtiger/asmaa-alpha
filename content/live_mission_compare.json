@@ -1,0 +1,64 @@
+{
+  "type": "mapping_practical",
+  "schemaVersion": "1.0",
+  "missionId": "live_compare",
+  "skillId": "skill_combine",
+  "mode": "learning",
+  "title": "compare (تجريبي)",
+  "unit": "count",
+  "scale": 1,
+  "objects": [
+    {
+      "id": "piece_one",
+      "label": "القطعة الأولى",
+      "quantity": "5"
+    },
+    {
+      "id": "piece_two",
+      "label": "القطعة الثانية",
+      "quantity": "3"
+    }
+  ],
+  "requiredActions": [
+    {
+      "action": "compare"
+    }
+  ],
+  "actionMap": {
+    "schemaVersion": "0.1",
+    "rules": [
+      {
+        "action": "compare",
+        "operation": "-"
+      }
+    ]
+  },
+  "expectedTemplate": "{piece_one} - {piece_two}",
+  "expectedResult": "2",
+  "scrolls": {
+    "full": [
+      "اطرح بعلامة - ثم = والناتج"
+    ],
+    "one_missing": [
+      "القطعة الأولى - ____ = الناتج"
+    ],
+    "half_hidden": [
+      "القطعة الأولى - ____ = ____"
+    ],
+    "minimal_clues": [
+      "طرح ثم ناتج"
+    ]
+  },
+  "workedSolution": [
+    "اربط حرف بكل قطعة",
+    "نفّذ الحركة بالأزرار",
+    "اكتب الجملة بعلامة الطرح"
+  ],
+  "encouragement": [
+    "كمّل، إنت قريب",
+    "خد وقتك وجرّب تاني"
+  ],
+  "guidance": {
+    "correctFormulaId": "combine"
+  }
+}

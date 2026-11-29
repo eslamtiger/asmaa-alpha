@@ -1,0 +1,12 @@
+{
+  "bundleVersion": "1.0",
+  "packId": "broken_pack",
+  "title": "Broken example",
+  "ui": { "direction": "rtl", "mathDirection": "ltr", "language": "ar" },
+  "files": {
+    "world": "./content/world_invalid.json",
+    "manifest": "./content/manifest_invalid.json",
+    "missions": ["./content/mission.json", "./content/does_not_exist.json"],
+    "guidance": "./content/guidance_invalid.json"
+  }
+}

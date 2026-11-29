@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "0.1",
+  "lessonId": "sandbox_lesson",
+  "missionId": "broken_mission",
+  "scenes": [ { "id": "scene_1", "width": 800, "height": 600, "background": "not-a-color" } ],
+  "objects": [
+    { "id": "tile_1", "kind": "tile", "quantity": "three", "unit": "count", "assetId": "placeholder_tile_a", "color": "#38bdf8", "x": 170, "y": 400 }
+  ],
+  "bindings": [ { "objectId": "tile_missing", "symbol": "a", "role": "addend" } ],
+  "formulas": [],
+  "interactions": [],
+  "validation": { "operation": "combine", "expectedResult": 5, "allowCommutative": true, "toleranceMode": "exact" },
+  "hints": { "partial": "", "complete": "", "contextual": {} },
+  "assistanceLevels": [],
+  "completionRules": { "requiresAllObjectsCombined": true, "requiresValidExpression": true, "requiresCorrectResult": true },
+  "rewardRules": []
+}

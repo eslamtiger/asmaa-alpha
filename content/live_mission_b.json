@@ -1,0 +1,27 @@
+{
+  "type": "mapping_practical",
+  "schemaVersion": "1.0",
+  "missionId": "live_combine_b",
+  "skillId": "skill_combine",
+  "mode": "learning",
+  "title": "ضم كسرين (تجريبي)",
+  "unit": "length",
+  "scale": 4,
+  "objects": [
+    { "id": "bar_one", "label": "الشريط الأول", "quantity": "1/2" },
+    { "id": "bar_two", "label": "الشريط الثاني", "quantity": "1/4" }
+  ],
+  "requiredActions": [{ "action": "merge" }],
+  "actionMap": { "schemaVersion": "0.1", "rules": [{ "action": "merge", "operation": "+" }] },
+  "expectedTemplate": "{bar_one} + {bar_two}",
+  "expectedResult": "3/4",
+  "scrolls": {
+    "full": ["اضم الشريطين بعلامة + وبعدها = والناتج"],
+    "one_missing": ["الشريط الأول + ____ = الناتج"],
+    "half_hidden": ["الشريط الأول + ____ = ____"],
+    "minimal_clues": ["ضم ثم ناتج"]
+  },
+  "workedSolution": ["اربط حرف بكل شريط", "اضم الشريطين بالأزرار", "اكتب الحرفين بينهم + ثم = والناتج"],
+  "encouragement": ["كمّل، إنت قريب", "جرّب تاني بهدوء"],
+  "guidance": { "correctFormulaId": "combine" }
+}

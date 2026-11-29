@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.1",
+  "provisional": true,
+  "currency": {
+    "id": "tokens",
+    "label": "رموز (عملة تجريبية)"
+  },
+  "rewards": [
+    {
+      "missionId": "m_sandbox",
+      "amount": 3
+    },
+    {
+      "missionId": "m_second",
+      "amount": 2
+    }
+  ],
+  "shop": [
+    {
+      "itemId": "item_flag",
+      "label": "علم (تجريبي)",
+      "price": 2,
+      "stackable": false
+    },
+    {
+      "itemId": "item_gem",
+      "label": "حجر (تجريبي)",
+      "price": 1,
+      "stackable": true
+    }
+  ]
+}

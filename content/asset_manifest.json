@@ -1,0 +1,1101 @@
+{
+  "schemaVersion": "0.4",
+  "provisional": true,
+  "note": "Alpha 0.1 asset manifest. Approved visual direction: the owner references (to be imported when received). Flattened concept boards are references only and must never be used as interactive gameplay screens; gameplay uses individual transparent sprites and separate background layers listed here. Every size is provisional.",
+  "approvedDirection": {
+    "status": "alpha_drafts_imported",
+    "source": "owner Drive: MQ_Art_01..03 (references), MQ_Alpha_Extracted_01..05 (individual alpha assets, 05 = GPT ART-002 required pack)",
+    "referencesDir": "public/assets/art/references",
+    "importedReferences": 16,
+    "note": "References and individual alpha-draft assets imported. Alpha drafts are provisional (crops, provisional masks, procedural boss poses, one variant each). The scholar portraits are fictional masked crops with the face fully covered; the chamber is an upscaled crop and the journal is drawn. Nothing is accepted final art; every human still hides eyes, nose and mouth.",
+    "importedAlphaAssets": 61
+  },
+  "safeFallback": "placeholder_featureless_silhouette",
+  "categories": [
+    "environments",
+    "props",
+    "ui",
+    "equipment"
+  ],
+  "assets": [
+    {
+      "id": "placeholder_featureless_silhouette",
+      "category": "equipment",
+      "kind": "sprite",
+      "format": "svg",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "generated_placeholder",
+      "status": "placeholder",
+      "usedBy": [
+        "slice",
+        "home"
+      ]
+    },
+    {
+      "id": "bg_caravan_rock",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "side",
+      "layers": [
+        "sky",
+        "far",
+        "mid",
+        "ground"
+      ],
+      "note": "Clean road; center crop to 16:9, no moving rock.",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_caravan_rock.webp"
+    },
+    {
+      "id": "bg_hub",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "over_shoulder",
+      "layers": [
+        "sky",
+        "far",
+        "mid",
+        "ground"
+      ],
+      "note": "Upscaled concept crop, no UI.",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_hub.webp"
+    },
+    {
+      "id": "bg_world_lugha",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "side",
+      "layers": [
+        "sky",
+        "far",
+        "mid",
+        "ground"
+      ],
+      "note": "first world \"لغة العالم\"",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_world_lugha.webp"
+    },
+    {
+      "id": "bg_arena",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "side",
+      "layers": [
+        "far",
+        "mid",
+        "ground"
+      ],
+      "note": "arena",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_arena.webp"
+    },
+    {
+      "id": "bg_boss_gate",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "side",
+      "layers": [
+        "far",
+        "mid",
+        "ground"
+      ],
+      "note": "boss gate and boss room",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_boss_gate.webp"
+    },
+    {
+      "id": "bg_chamber",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "usedBy": [
+        "boss"
+      ],
+      "framing": "interior",
+      "layers": [
+        "back",
+        "mid"
+      ],
+      "note": "chamber",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_chamber.webp"
+    },
+    {
+      "id": "bg_journal",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "framing": "interior",
+      "layers": [
+        "back",
+        "mid"
+      ],
+      "note": "journal room",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_journal.webp"
+    },
+    {
+      "id": "bg_shop",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "interior",
+      "layers": [
+        "back",
+        "mid"
+      ],
+      "note": "shop",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_shop.webp"
+    },
+    {
+      "id": "bg_knowledge_house",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "framing": "interior",
+      "layers": [
+        "back",
+        "mid"
+      ],
+      "note": "knowledge house",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_knowledge_house.webp"
+    },
+    {
+      "id": "obj_rock",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "512x512",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_rock.png"
+    },
+    {
+      "id": "obj_lever_beam",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "512x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_lever_beam.png",
+      "note": "Angled source; rotate in engine or replace with horizontal art."
+    },
+    {
+      "id": "obj_fulcrum",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_fulcrum.png"
+    },
+    {
+      "id": "obj_caravan_wagon",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "768x384",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_caravan_wagon.png"
+    },
+    {
+      "id": "obj_countable_item",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "64x64",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_countable_item.png"
+    },
+    {
+      "id": "obj_bag",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "192x192",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_bag.png"
+    },
+    {
+      "id": "obj_tray",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "384x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_tray.png"
+    },
+    {
+      "id": "obj_balance_pan",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x128",
+      "anchor": "top_center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_balance_pan.png"
+    },
+    {
+      "id": "obj_balance_beam",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "512x96",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_balance_beam.png"
+    },
+    {
+      "id": "obj_unknown_bag",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "192x192",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_unknown_bag.png"
+    },
+    {
+      "id": "obj_square_tile",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "64x64",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_square_tile.png"
+    },
+    {
+      "id": "obj_scroll",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_scroll.png"
+    },
+    {
+      "id": "obj_compass",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_compass.png"
+    },
+    {
+      "id": "obj_clock_token",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_clock_token.png"
+    },
+    {
+      "id": "icon_heart",
+      "category": "ui",
+      "kind": "icon",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_heart.png"
+    },
+    {
+      "id": "icon_token",
+      "category": "ui",
+      "kind": "icon",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_token.png"
+    },
+    {
+      "id": "icon_xp",
+      "category": "ui",
+      "kind": "icon",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_xp.png"
+    },
+    {
+      "id": "icon_scroll",
+      "category": "ui",
+      "kind": "icon",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_scroll.png"
+    },
+    {
+      "id": "icon_compass",
+      "category": "ui",
+      "kind": "icon",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_compass.png"
+    },
+    {
+      "id": "icon_pen",
+      "category": "ui",
+      "kind": "icon",
+      "format": "svg",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_pen.svg"
+    },
+    {
+      "id": "ui_panel_9slice",
+      "category": "ui",
+      "kind": "panel",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_panel_9slice.png"
+    },
+    {
+      "id": "ui_button_set",
+      "category": "ui",
+      "kind": "button",
+      "format": "png",
+      "size": "512x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_button_set.png"
+    },
+    {
+      "id": "ui_arena_card_1_to_5",
+      "category": "ui",
+      "kind": "card",
+      "format": "png",
+      "size": "384x256",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_arena_card_1_to_5.png"
+    },
+    {
+      "id": "ui_boss_banner",
+      "category": "ui",
+      "kind": "banner",
+      "format": "png",
+      "size": "1024x256",
+      "anchor": "top_center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_boss_banner.png"
+    },
+    {
+      "id": "ui_mastery_tree_nodes",
+      "category": "ui",
+      "kind": "node",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_mastery_tree_nodes.png"
+    },
+    {
+      "id": "ui_title_logo",
+      "category": "ui",
+      "kind": "logo",
+      "format": "png",
+      "size": "1200x400",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "usedBy": [
+        "title"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_title_logo.png",
+      "note": "wordmark re-rendered from the same words and colours with padding (scripts/gen-title-logo.mjs): the delivered ART-002 file was cropped at both edges"
+    },
+    {
+      "id": "hero_rear_body",
+      "category": "equipment",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "slots": [
+        "body",
+        "cloak",
+        "headwear",
+        "face_cover"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/hero_rear_body.png",
+      "note": "Temporary rear-view drawn sprite; includes baked headwear."
+    },
+    {
+      "id": "hero_cloak_variants",
+      "category": "equipment",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "slots": [
+        "body",
+        "cloak",
+        "headwear",
+        "face_cover"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/hero_cloak_variants.png"
+    },
+    {
+      "id": "hero_headwear_set",
+      "category": "equipment",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "slots": [
+        "body",
+        "cloak",
+        "headwear",
+        "face_cover"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/hero_headwear_set.png",
+      "note": "Single provisional overlay, aligned to hero canvas; not full variant set."
+    },
+    {
+      "id": "hero_face_cover_opaque_set",
+      "category": "equipment",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "slots": [
+        "body",
+        "cloak",
+        "headwear",
+        "face_cover"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/hero_face_cover_opaque_set.png",
+      "note": "Single provisional overlay, aligned to hero canvas; not full variant set."
+    },
+    {
+      "id": "mentor_portrait",
+      "category": "equipment",
+      "kind": "portrait",
+      "format": "webp",
+      "size": "512x512",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/mentor_portrait.webp",
+      "note": "Provisional crop, aspect adjusted; no historical likeness."
+    },
+    {
+      "id": "npc_silhouette_set",
+      "category": "equipment",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/npc_silhouette_set.png",
+      "note": "One neutral silhouette, not full set."
+    },
+    {
+      "id": "scholar_portraits_set",
+      "category": "equipment",
+      "kind": "portrait",
+      "format": "webp",
+      "size": "512x512",
+      "anchor": "center",
+      "source": "reference:pending",
+      "status": "missing",
+      "usedBy": [
+        "home"
+      ],
+      "rule": "no visible eyes, nose or mouth; opaque face cover or featureless silhouette",
+      "note": "4 of 12 delivered as individual ids (al-Biruni, al-Khwarizmi, Ibn al-Haytham, Thabit ibn Qurra); 8 still missing"
+    },
+    {
+      "id": "anim_lever_tilt",
+      "category": "environments",
+      "kind": "animation",
+      "format": "png",
+      "size": "8 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/anim_lever_tilt.png",
+      "note": "Horizontal strip, procedural provisional motion; frame size (256, 256)"
+    },
+    {
+      "id": "anim_rock_lift",
+      "category": "props",
+      "kind": "animation",
+      "format": "png",
+      "size": "8 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/anim_rock_lift.png",
+      "note": "Horizontal strip, procedural provisional motion; frame size (256, 256)"
+    },
+    {
+      "id": "anim_caravan_roll",
+      "category": "props",
+      "kind": "animation",
+      "format": "png",
+      "size": "12 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/anim_caravan_roll.png",
+      "note": "Horizontal strip, procedural provisional motion; frame size (256, 256)"
+    },
+    {
+      "id": "anim_hero_walk_rear",
+      "category": "equipment",
+      "kind": "animation",
+      "format": "png",
+      "size": "8 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/anim_hero_walk_rear.png",
+      "note": "Horizontal strip, procedural provisional motion; frame size (256, 256)"
+    },
+    {
+      "id": "anim_bag_fill",
+      "category": "props",
+      "kind": "animation",
+      "format": "png",
+      "size": "6 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_04",
+      "status": "present",
+      "usedBy": [
+        "slice"
+      ],
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/anim_bag_fill.png",
+      "note": "Horizontal strip, procedural provisional motion; frame size (256, 256)"
+    },
+    {
+      "id": "obj_balance_preview",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "512x384",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_balance_preview.png",
+      "usedBy": [],
+      "note": "Whole scale only; not independent pan/beam."
+    },
+    {
+      "id": "obj_coin_extra",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_coin_extra.png",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "obj_crate_extra",
+      "category": "props",
+      "kind": "sprite",
+      "format": "png",
+      "size": "256x256",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_01",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/obj_crate_extra.png",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "bg_canyon_extra",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_canyon_extra.webp",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "bg_cave_extra",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_cave_extra.webp",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "bg_oasis_extra",
+      "category": "environments",
+      "kind": "scene_background",
+      "format": "webp",
+      "size": "1600x900",
+      "anchor": "top_left",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/environments/bg_oasis_extra.webp",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "ui_title_logo_preview",
+      "category": "ui",
+      "kind": "ui_piece",
+      "format": "png",
+      "size": "1024x384",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_02",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_title_logo_preview.png",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "icon_pen_preview",
+      "category": "ui",
+      "kind": "icon",
+      "format": "png",
+      "size": "128x128",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_03",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/icon_pen_preview.png",
+      "usedBy": [],
+      "note": "alpha draft from the owner art pack"
+    },
+    {
+      "id": "anim_boss_defeat",
+      "category": "props",
+      "kind": "animation",
+      "format": "png",
+      "size": "8 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/anim_boss_defeat.png",
+      "usedBy": [
+        "boss"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "anim_boss_hit",
+      "category": "props",
+      "kind": "animation",
+      "format": "png",
+      "size": "8 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/anim_boss_hit.png",
+      "usedBy": [
+        "boss"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "anim_boss_idle",
+      "category": "props",
+      "kind": "animation",
+      "format": "png",
+      "size": "8 frames",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/props/anim_boss_idle.png",
+      "usedBy": [
+        "boss"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "scholar_al_biruni",
+      "category": "equipment",
+      "kind": "portrait",
+      "format": "webp",
+      "size": "512x512",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/scholar_al_biruni.webp",
+      "usedBy": [
+        "hub"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "scholar_al_khwarizmi",
+      "category": "equipment",
+      "kind": "portrait",
+      "format": "webp",
+      "size": "512x512",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/scholar_al_khwarizmi.webp",
+      "usedBy": [
+        "hub"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "scholar_ibn_al_haytham",
+      "category": "equipment",
+      "kind": "portrait",
+      "format": "webp",
+      "size": "512x512",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/scholar_ibn_al_haytham.webp",
+      "usedBy": [
+        "hub"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "scholar_thabit_ibn_qurra",
+      "category": "equipment",
+      "kind": "portrait",
+      "format": "webp",
+      "size": "512x512",
+      "anchor": "bottom_center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/equipment/scholar_thabit_ibn_qurra.webp",
+      "usedBy": [
+        "hub"
+      ],
+      "note": "provisional alpha draft delivered for art-002"
+    },
+    {
+      "id": "ui_title_logo_delivered",
+      "category": "ui",
+      "kind": "logo",
+      "format": "png",
+      "size": "1200x400",
+      "anchor": "center",
+      "source": "owner Drive MQ_Alpha_Extracted_05 (GPT ART-002 required pack)",
+      "status": "present",
+      "quality": "alpha_draft",
+      "file": "public/assets/art/ui/ui_title_logo_delivered.png",
+      "usedBy": [],
+      "note": "delivered file as-is: the glyphs touch both edges, kept for reference only"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "caravan_rock",
+      "background": "bg_caravan_rock",
+      "framing": "side",
+      "interactive": [
+        "obj_lever_beam",
+        "obj_fulcrum",
+        "obj_rock"
+      ]
+    },
+    {
+      "id": "hub",
+      "background": "bg_hub",
+      "framing": "over_shoulder",
+      "interactive": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "bundleVersion": "1.0",
+  "packId": "live_arena",
+  "title": "Live mission pack live_arena",
+  "ui": { "direction": "rtl", "mathDirection": "ltr", "language": "ar" },
+  "files": {
+    "world": "./content/world_live_arena.json",
+    "manifest": "./content/manifest_a.json",
+    "missions": ["./content/live_mission_arena_a.json"],
+    "guidance": "./content/guidance_neutral.json",
+    "economy": "./content/economy_pack_a.json"
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://math-quest.local/content.schema.json",
+  "title": "Math Quest content contract",
+  "description": "Generated from src/domain/types.ts by tests/unit/schema-export.test.ts. Structural rules only; cross-reference rules (unique ids, resolvable bindings, drop zone inside the scene, expectedResult equal to the object total) are enforced by the Zod superRefine in the engine.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lessonId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "missionId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenes": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "width": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "height": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "background": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        },
+        "required": [
+          "id",
+          "width",
+          "height",
+          "background"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "objects": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "tile",
+              "block",
+              "placeholder"
+            ]
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "unit": {
+            "type": "string",
+            "enum": [
+              "count",
+              "cm",
+              "kg",
+              "ml"
+            ]
+          },
+          "assetId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          },
+          "width": {
+            "default": 96,
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "height": {
+            "default": 96,
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "quantity",
+          "unit",
+          "assetId",
+          "color",
+          "x",
+          "y",
+          "width",
+          "height"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "bindings": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "objectId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "symbol": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "addend",
+              "minuend",
+              "subtrahend",
+              "result"
+            ]
+          }
+        },
+        "required": [
+          "objectId",
+          "symbol",
+          "role"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "formulas": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "enum": [
+              "combine",
+              "split",
+              "compare",
+              "balance",
+              "distribute"
+            ]
+          },
+          "expression": {
+            "type": "string",
+            "minLength": 1
+          },
+          "resultSymbol": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "operation",
+          "expression",
+          "resultSymbol"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "interactions": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "combine",
+              "split"
+            ]
+          },
+          "accepts": {
+            "type": "string",
+            "enum": [
+              "tile",
+              "block",
+              "placeholder"
+            ]
+          },
+          "dropZone": {
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              },
+              "width": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "height": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "required": [
+              "x",
+              "y",
+              "width",
+              "height"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "accepts",
+          "dropZone"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "type": "string",
+          "enum": [
+            "combine",
+            "split",
+            "compare",
+            "balance",
+            "distribute"
+          ]
+        },
+        "expectedResult": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "allowCommutative": {
+          "type": "boolean"
+        },
+        "toleranceMode": {
+          "type": "string",
+          "const": "exact"
+        }
+      },
+      "required": [
+        "operation",
+        "expectedResult",
+        "allowCommutative",
+        "toleranceMode"
+      ],
+      "additionalProperties": false
+    },
+    "hints": {
+      "type": "object",
+      "properties": {
+        "partial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "complete": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contextual": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "partial",
+        "complete",
+        "contextual"
+      ],
+      "additionalProperties": false
+    },
+    "assistanceLevels": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "level",
+          "label",
+          "description"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "completionRules": {
+      "type": "object",
+      "properties": {
+        "requiresAllObjectsCombined": {
+          "type": "boolean"
+        },
+        "requiresValidExpression": {
+          "type": "boolean"
+        },
+        "requiresCorrectResult": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "requiresAllObjectsCombined",
+        "requiresValidExpression",
+        "requiresCorrectResult"
+      ],
+      "additionalProperties": false
+    },
+    "rewardRules": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "star",
+              "badge",
+              "token"
+            ]
+          },
+          "amount": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "amount",
+          "idempotencyKey"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "lessonId",
+    "missionId",
+    "scenes",
+    "objects",
+    "bindings",
+    "formulas",
+    "interactions",
+    "validation",
+    "hints",
+    "assistanceLevels",
+    "completionRules",
+    "rewardRules"
+  ],
+  "additionalProperties": false
+}

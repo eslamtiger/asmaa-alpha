@@ -1,0 +1,10 @@
+{
+  "subject": "vocabulary_demo",
+  "note": "Neutral non-math fixture: proves the engine core runs on other content. Not curriculum.",
+  "skills": ["vocab_a", "vocab_b"],
+  "lessons": ["lesson_one"],
+  "questions": [
+    { "id": "n1", "skillId": "vocab_a", "prompt": "word_1", "answer": "meaning_1" },
+    { "id": "n2", "skillId": "vocab_b", "prompt": "word_2", "answer": "meaning_2" }
+  ]
+}

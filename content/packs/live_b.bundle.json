@@ -1,0 +1,13 @@
+{
+  "bundleVersion": "1.0",
+  "packId": "live_b",
+  "title": "Live mission pack live_b",
+  "ui": { "direction": "rtl", "mathDirection": "ltr", "language": "ar" },
+  "files": {
+    "world": "./content/world_live_b.json",
+    "manifest": "./content/manifest_b.json",
+    "missions": ["./content/live_mission_b.json"],
+    "guidance": "./content/guidance_live_b.json",
+    "economy": "./content/economy_pack_b.json"
+  }
+}

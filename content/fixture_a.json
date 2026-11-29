@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "0.1",
+  "lessonId": "sandbox_lesson",
+  "missionId": "combine_counts_a",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "width": 800,
+      "height": 600,
+      "background": "#0b1220"
+    }
+  ],
+  "objects": [
+    {
+      "id": "tile_1",
+      "kind": "tile",
+      "quantity": 3,
+      "unit": "count",
+      "assetId": "placeholder_tile_a",
+      "color": "#38bdf8",
+      "x": 170,
+      "y": 400,
+      "width": 96,
+      "height": 96
+    },
+    {
+      "id": "tile_2",
+      "kind": "tile",
+      "quantity": 2,
+      "unit": "count",
+      "assetId": "placeholder_tile_b",
+      "color": "#f472b6",
+      "x": 330,
+      "y": 400,
+      "width": 96,
+      "height": 96
+    }
+  ],
+  "bindings": [
+    {
+      "objectId": "tile_1",
+      "symbol": "a",
+      "role": "addend"
+    },
+    {
+      "objectId": "tile_2",
+      "symbol": "b",
+      "role": "addend"
+    }
+  ],
+  "formulas": [
+    {
+      "id": "formula_combine",
+      "operation": "combine",
+      "expression": "a + b",
+      "resultSymbol": "total"
+    }
+  ],
+  "interactions": [
+    {
+      "id": "combine_bin",
+      "type": "combine",
+      "accepts": "tile",
+      "dropZone": {
+        "x": 580,
+        "y": 400,
+        "width": 180,
+        "height": 180
+      }
+    }
+  ],
+  "validation": {
+    "operation": "combine",
+    "expectedResult": 5,
+    "allowCommutative": true,
+    "toleranceMode": "exact"
+  },
+  "hints": {
+    "partial": "الخطوة الأولى: {firstTerm}. الباقي عليك.",
+    "complete": "الحل الكامل: {completeExpression} = {expected}.",
+    "contextual": {
+      "wrong_mapping": "الأرقام في التعبير مش هي نفس الأرقام اللي في القطع. القطع اللي في الصندوق فيها: {quantities}.",
+      "wrong_result": "التعبير مظبوط لكن الناتج مش مظبوط. {expression} = {expected}، إنت كتبت {stated}.",
+      "missing_result": "كتبت التعبير من غير الناتج. كمّل بعد علامة =.",
+      "unparsable": "الصيغة مش مفهومة. اكتب أرقام بينها علامة +، وبعدها = والناتج.",
+      "not_ready": "لازم تحط كل القطع في الصندوق الأول."
+    }
+  },
+  "assistanceLevels": [
+    {
+      "level": 0,
+      "label": "مستقل",
+      "description": "حل كامل من غير تلميح ومن غير محاولة خاطئة."
+    },
+    {
+      "level": 1,
+      "label": "بمساعدة جزئية",
+      "description": "استخدم تلميح أو أخطأ مرة قبل الحل."
+    },
+    {
+      "level": 2,
+      "label": "بمساعدة كاملة",
+      "description": "طلب الحل الكامل."
+    }
+  ],
+  "completionRules": {
+    "requiresAllObjectsCombined": true,
+    "requiresValidExpression": true,
+    "requiresCorrectResult": true
+  },
+  "rewardRules": [
+    {
+      "id": "reward_star_1",
+      "type": "star",
+      "amount": 1,
+      "idempotencyKey": "combine_counts_a:star:1"
+    }
+  ]
+}

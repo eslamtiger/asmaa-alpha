@@ -1,0 +1,19 @@
+{
+  "bundleVersion": "1.0",
+  "packId": "live_compare",
+  "title": "Live mission pack live_a",
+  "ui": {
+    "direction": "rtl",
+    "mathDirection": "ltr",
+    "language": "ar"
+  },
+  "files": {
+    "world": "./content/world_live_compare.json",
+    "manifest": "./content/manifest_a.json",
+    "missions": [
+      "./content/live_mission_compare.json"
+    ],
+    "guidance": "./content/guidance_neutral.json",
+    "economy": "./content/economy_pack_a.json"
+  }
+}

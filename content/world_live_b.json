@@ -1,0 +1,177 @@
+{
+  "schemaVersion": "0.1",
+  "worldId": "live_world_b",
+  "startScene": "menu",
+  "avatar": {
+    "assetId": "avatar",
+    "speed": 220,
+    "width": 28,
+    "height": 28
+  },
+  "scenes": [
+    {
+      "id": "menu",
+      "kind": "menu",
+      "title": "عالم تجريبي ب",
+      "width": 800,
+      "height": 600,
+      "background": "#0b1220",
+      "exits": [
+        {
+          "id": "menu_start",
+          "rect": {
+            "x": 400,
+            "y": 300,
+            "width": 10,
+            "height": 10
+          },
+          "to": "zone_one",
+          "spawn": {
+            "x": 120,
+            "y": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "zone_one",
+      "kind": "exploration",
+      "title": "الساحة الأولى",
+      "width": 800,
+      "height": 600,
+      "background": "#1f1f4a",
+      "backgroundAssetId": "bg_field_a",
+      "spawn": {
+        "x": 120,
+        "y": 300
+      },
+      "obstacles": [
+        {
+          "x": 400,
+          "y": 300,
+          "width": 60,
+          "height": 200
+        }
+      ],
+      "exits": [
+        {
+          "id": "to_b",
+          "rect": {
+            "x": 770,
+            "y": 300,
+            "width": 40,
+            "height": 120
+          },
+          "to": "zone_two",
+          "spawn": {
+            "x": 80,
+            "y": 300
+          }
+        }
+      ],
+      "npcs": [
+        {
+          "id": "npc_1",
+          "x": 250,
+          "y": 150,
+          "assetId": "npc_guide",
+          "label": "المرشد",
+          "dialogueId": "dlg_intro",
+          "radius": 70
+        }
+      ]
+    },
+    {
+      "id": "zone_two",
+      "kind": "exploration",
+      "title": "الساحة الثانية",
+      "width": 800,
+      "height": 600,
+      "background": "#3a1f2f",
+      "backgroundAssetId": "bg_field_b",
+      "spawn": {
+        "x": 80,
+        "y": 300
+      },
+      "obstacles": [
+        {
+          "x": 400,
+          "y": 150,
+          "width": 200,
+          "height": 40
+        },
+        {
+          "x": 400,
+          "y": 450,
+          "width": 200,
+          "height": 40
+        }
+      ],
+      "exits": [
+        {
+          "id": "to_a",
+          "rect": {
+            "x": 30,
+            "y": 300,
+            "width": 40,
+            "height": 120
+          },
+          "to": "zone_one",
+          "spawn": {
+            "x": 730,
+            "y": 300
+          }
+        }
+      ],
+      "npcs": []
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "dlg_intro",
+      "start": "n1",
+      "nodes": [
+        {
+          "id": "n1",
+          "text": "أهلاً. ده حوار تجريبي محايد.",
+          "next": "n2"
+        },
+        {
+          "id": "n2",
+          "text": "عايز تجرب المهمة التجريبية؟",
+          "choices": [
+            {
+              "text": "أيوه، يلا",
+              "actions": [
+                {
+                  "type": "startMission",
+                  "missionId": "m_b_first"
+                }
+              ]
+            },
+            {
+              "text": "لا، بعدين",
+              "actions": [
+                {
+                  "type": "close"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "id": "m_b_first",
+      "contentUrl": "./content/live_mission_b.json",
+      "onComplete": [
+        {
+          "type": "setFlag",
+          "flag": "sandbox_done"
+        }
+      ]
+    }
+  ]
+}

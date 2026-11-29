@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "0.1",
+  "packId": "neutral_pack_a",
+  "assets": [
+    {
+      "id": "bg_field_a",
+      "type": "background",
+      "path": "assets/bg_field_a.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": "bg_field_b",
+      "type": "background",
+      "path": "assets/bg_field_b.png",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": "avatar",
+      "type": "spritesheet",
+      "path": "assets/avatar.png",
+      "width": 128,
+      "height": 32,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "frame": {
+        "width": 32,
+        "height": 32,
+        "count": 4
+      },
+      "animations": [
+        {
+          "id": "idle",
+          "frames": [
+            0
+          ],
+          "frameRate": 1,
+          "loop": true
+        },
+        {
+          "id": "walk",
+          "frames": [
+            1,
+            2,
+            3,
+            2
+          ],
+          "frameRate": 8,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "id": "npc_guide",
+      "type": "sprite",
+      "path": "assets/npc.png",
+      "width": 48,
+      "height": 48,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "icon_exit",
+      "type": "icon",
+      "path": "assets/icon_exit.png",
+      "width": 32,
+      "height": 32
+    }
+  ]
+}

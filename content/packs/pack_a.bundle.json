@@ -1,0 +1,13 @@
+{
+  "bundleVersion": "1.0",
+  "packId": "neutral_pack_a",
+  "title": "Neutral pack A",
+  "ui": { "direction": "rtl", "mathDirection": "ltr", "language": "ar" },
+  "files": {
+    "world": "./content/world_neutral.json",
+    "manifest": "./content/manifest_a.json",
+    "missions": ["./content/mission.json"],
+    "guidance": "./content/guidance_neutral.json",
+    "economy": "./content/economy_pack_a.json"
+  }
+}

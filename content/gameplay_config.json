@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "0.1",
+  "provisional": true,
+  "mastery": {
+    "window": 10,
+    "minObservations": 8,
+    "threshold": 0.8
+  },
+  "xp": {
+    "base": 10,
+    "unaidedBonus": 0.25,
+    "scrollPenalty": 0.1,
+    "floor": 0.5,
+    "streakMilestones": [
+      {
+        "at": 5,
+        "bonus": 0.1
+      },
+      {
+        "at": 10,
+        "bonus": 0.25
+      },
+      {
+        "at": 20,
+        "bonus": 0.5
+      }
+    ]
+  },
+  "tokens": {
+    "base": 1,
+    "accuracyRate": 2,
+    "independenceRate": 2,
+    "fluencyRate": 1,
+    "streakRate": 1
+  },
+  "hearts": {
+    "max": 3,
+    "wrong": 1,
+    "mentorStep": 0.5
+  },
+  "recovery": {
+    "maxSkills": 5,
+    "minCorrectTotal": 7,
+    "minCorrectPerSkill": 3,
+    "consecutivePerSkill": 3
+  },
+  "fluency": {
+    "defaultReferenceSeconds": 15
+  }
+}

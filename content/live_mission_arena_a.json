@@ -1,0 +1,64 @@
+{
+  "type": "mapping_practical",
+  "schemaVersion": "1.0",
+  "missionId": "live_arena_a",
+  "skillId": "skill_combine",
+  "mode": "arena",
+  "title": "ضم قطعتين (تجريبي)",
+  "unit": "count",
+  "scale": 1,
+  "objects": [
+    {
+      "id": "piece_one",
+      "label": "القطعة الأولى",
+      "quantity": "3"
+    },
+    {
+      "id": "piece_two",
+      "label": "القطعة الثانية",
+      "quantity": "2"
+    }
+  ],
+  "requiredActions": [
+    {
+      "action": "merge"
+    }
+  ],
+  "actionMap": {
+    "schemaVersion": "0.1",
+    "rules": [
+      {
+        "action": "merge",
+        "operation": "+"
+      }
+    ]
+  },
+  "expectedTemplate": "{piece_one} + {piece_two}",
+  "expectedResult": "5",
+  "scrolls": {
+    "full": [
+      "اضم القطعتين بعلامة + وبعدها = والناتج"
+    ],
+    "one_missing": [
+      "القطعة الأولى + ____ = الناتج"
+    ],
+    "half_hidden": [
+      "القطعة الأولى + ____ = ____"
+    ],
+    "minimal_clues": [
+      "ضم ثم ناتج"
+    ]
+  },
+  "workedSolution": [
+    "اربط حرف بكل قطعة",
+    "اضم القطعتين بالأزرار",
+    "اكتب الحرفين بينهم + ثم = والناتج بعد ما تعد"
+  ],
+  "encouragement": [
+    "كمّل، إنت قريب",
+    "خد وقتك وجرّب تاني"
+  ],
+  "guidance": {
+    "correctFormulaId": "combine"
+  }
+}
